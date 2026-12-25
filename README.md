@@ -14,15 +14,15 @@
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://my-readme-stats-e1clipihb-sukesann2000s-projects.vercel.app/api?username=SUKEsann2000&show_icons=true&theme=transparent)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=SUKEsann2000&show_icons=true&theme=transparent)
 
-![Top Langs](https://my-readme-stats-e1clipihb-sukesann2000s-projects.vercel.app/api/top-langs/?username=SUKEsann2000&layout=compact&theme=transparent)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SUKEsann2000&layout=compact&theme=transparent)
 
 ---
 
 ## 🔥 Activity
 
-[![GitHub Streak](https://github-readme-streak-stats-vijaypur.vercel.app/?user=SUKEsann2000)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=SUKEsann2000)](https://git.io/streak-stats)
 
 ---
 
